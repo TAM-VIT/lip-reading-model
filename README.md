@@ -38,6 +38,33 @@ For this project we extracted individual word-level clips for our 12-word vocabu
 
 Processed data lives in `data/processed/<word>/clip_*.npy`, organized into one folder per word class. This directory is gitignored due to size — regenerate it locally from the raw GRID clips using the preprocessing scripts.
 
+**Clip naming.** Extracted clip filenames encode the speaker, GRID video ID and frame range, e.g. `s1_bwag6p_f021-026.npy` → speaker `s1`, video `bwag6p`, frames 21–26. A sample clip of this form is included at `from_scratch/s1_bbbs7a_f040-047.npy`.
+
+**Directory layout.** Both `from_scratch/train.py` and `from_scratch/dataset.py` expect one subfolder per word (the dataset class defaults to `data/train`, the training script to `data/processed`):
+
+```
+data/processed/            # or data/train/
+├── again/
+├── bin/
+├── blue/
+├── green/
+├── lay/
+├── now/
+├── place/
+├── please/
+├── red/
+├── set/
+├── soon/
+└── white/
+```
+
+**Label mapping.** Labels are integer-encoded in `from_scratch/labels.json`:
+
+```json
+{"again": 0, "bin": 1, "blue": 2, "green": 3, "lay": 4, "now": 5,
+ "place": 6, "please": 7, "red": 8, "set": 9, "soon": 10, "white": 11}
+```
+
 ## Model Architecture
 
 A two-stage CNN + LSTM design, implemented from scratch in PyTorch (`from_scratch/model.py`):
