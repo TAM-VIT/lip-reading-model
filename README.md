@@ -1,4 +1,6 @@
-# LipReader — Word-Level Lip Reading with CNN + LSTM
+# Lip Reading Model - TAM Project Cycle - Proj 1
+
+**LipReader — Word-Level Lip Reading with CNN + LSTM**
 
 A from-scratch deep learning system that reads lips from short silent video clips and predicts which of 12 words was spoken. Built end-to-end: video preprocessing, a custom PyTorch CNN+LSTM model, a FastAPI backend, and a React frontend with live lip-region tracking.
 
@@ -12,6 +14,7 @@ A from-scratch deep learning system that reads lips from short silent video clip
 - [Training](#training)
 - [Running Inference](#running-inference)
 - [Running the Full App](#running-the-full-app)
+- [Contributors](#contributors)
 
 ## Overview
 
@@ -209,3 +212,8 @@ Upload one of the pre-recorded clips in `backend/demo_clips/` (or record your ow
 ---
 
 Built by the TAM-VIT for a from-scratch lip reading project, migrating away from an earlier LipNet-based approach to this custom CNN+LSTM model.
+
+## Contributors
+
+- Original author: [tanvih23](https://github.com/tanvih23) — original repository: https://github.com/tanvih23/lip-reading-model
+- Contributions from the TAM-VIT team members listed in the repository's commit history.
